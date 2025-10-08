@@ -1,0 +1,547 @@
+
+                <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peleadores - UFC Guide</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>UFC <span>GUIDE</span></h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="fighters.html" class="nav-link active">Peleadores</a>
+                <a href="styles.html" class="nav-link">Estilos</a>
+                <a href="tips.html" class="nav-link">Tips</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+        <div class="container">
+            <h1 class="page-title">Peleadores Destacados de UFC</h1>
+            
+            
+            
+            <!-- Filtros mejorados -->
+            <div class="filters-section">
+                <h3>Filtrar por División</h3>
+                <div class="filters">
+                    <button class="filter-btn active" data-category="all">
+                        <i class="fas fa-users"></i> Todos
+                    </button>
+                    <button class="filter-btn" data-category="heavyweight">
+                        <i class="fas fa-weight-hanging"></i> Peso Pesado
+                    </button>
+                    <button class="filter-btn" data-category="light-heavyweight">
+                        <i class="fas fa-fist-raised"></i> Semipesado
+                    </button>
+                    <button class="filter-btn" data-category="middleweight">
+                        <i class="fas fa-hand-rock"></i> Peso Medio
+                    </button>
+                    <button class="filter-btn" data-category="welterweight">
+                        <i class="fas fa-hand-paper"></i> Wélter
+                    </button>
+                    <button class="filter-btn" data-category="lightweight">
+                        <i class="fas fa-running"></i> Peso Ligero
+                    </button>
+                    <button class="filter-btn" data-category="featherweight">
+                        <i class="fas fa-feather"></i> Peso Pluma
+                    </button>
+                    <button class="filter-btn" data-category="bantamweight">
+                        <i class="fas fa-bolt"></i> Peso Gallo
+                    </button>
+                    <button class="filter-btn" data-category="flyweight">
+                        <i class="fas fa-paper-plane"></i> Peso Mosca
+                    </button>
+                </div>
+            </div>
+
+       
+            <!-- Grid de peleadores -->
+            <div class="fighters-grid" id="fighters-grid">
+                <!-- PESO PESADO -->
+                <div class="fighter-card" data-category="heavyweight" data-name="jon jones">
+                    <div class="fighter-image">
+                        <img src="img.home/jonJones.jfif" alt="Jon Jones">
+                        
+                    
+                
+                    </div>
+                
+                    <div class="fighter-info">
+                        <h3>Jon Jones</h3>
+                    <p class="weight-class heavyweight">Peso Pesado</p>
+                        <p class="record">Récord: 27-1-0 (1 NC)</p>
+                        <p class="nickname">"Bones"</p>
+                        <p class="bio">Considerado uno de los mejores peleadores de todos los tiempos. Dominio completo en striking y grappling con un alcance excepcional.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 10</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 6</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 11</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 1</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">Wrestling</span>
+                            <span class="style-tag">Muay Thai</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fighter-card" data-category="heavyweight" data-name="stipe miocic">
+                    <div class="fighter-image">
+                        <div class="placeholder-img heavyweight-bg">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Stipe Miocic</h3>
+                        <p class="weight-class heavyweight">Peso Pesado</p>
+                        <p class="record">Récord: 20-4-0</p>
+                        <p class="nickname">"The Firefighter"</p>
+                        <p class="bio">Ex-campeón de peso pesado con el mayor número de defensas consecutivas del título en la división.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 14</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 1</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 4</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 0</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">Boxing</span>
+                            <span class="style-tag">Wrestling</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SEMIPESADO -->
+                <div class="fighter-card" data-category="light-heavyweight" data-name="alex pereira">
+                    <div class="fighter-image">
+                        <div class="placeholder-img light-heavyweight-bg">
+                            <i class="fas fa-user-ninja"></i>
+                        </div>
+                        <div class="champion-badge">
+                            <i class="fas fa-crown"></i> Campeón
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Alex Pereira</h3>
+                        <p class="weight-class light-heavyweight">Semipesado</p>
+                        <p class="record">Récord: 9-2-0</p>
+                        <p class="nickname">"Poatan"</p>
+                        <p class="bio">Ex-campeón de kickboxing con poder de nocaut devastador. Único peleador en ser campeón en dos divisiones simultáneamente.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 7</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 0</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 2</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 4</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">Kickboxing</span>
+                            <span class="style-tag">Muay Thai</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PESO MEDIO -->
+                <div class="fighter-card" data-category="middleweight" data-name="dricus du plessis">
+                    <div class="fighter-image">
+                        <div class="placeholder-img middleweight-bg">
+                            <i class="fas fa-user-astronaut"></i>
+                        </div>
+                        <div class="champion-badge">
+                            <i class="fas fa-crown"></i> Campeón
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Dricus Du Plessis</h3>
+                        <p class="weight-class middleweight">Peso Medio</p>
+                        <p class="record">Récord: 21-2-0</p>
+                        <p class="nickname">"Stillknocks"</p>
+                        <p class="bio">Campeón sudafricano con un estilo agresivo y versátil. Excelente finalizador tanto de pie como en el suelo.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 8</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 8</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 1</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 6</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">MMA</span>
+                            <span class="style-tag">BJJ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fighter-card" data-category="middleweight" data-name="israel adesanya">
+                    <div class="fighter-image">
+                        <div class="placeholder-img middleweight-bg">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Israel Adesanya</h3>
+                        <p class="weight-class middleweight">Peso Medio</p>
+                        <p class="record">Récord: 24-3-0</p>
+                        <p class="nickname">"The Last Stylebender"</p>
+                        <p class="bio">Ex-campeón con background en kickboxing. Conocido por su precisión, timing y habilidades de contraataque.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 15</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 0</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 5</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 1</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">Kickboxing</span>
+                            <span class="style-tag">Boxing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WÉLTER -->
+                <div class="fighter-card" data-category="welterweight" data-name="belal muhammad">
+                    <div class="fighter-image">
+                        <div class="placeholder-img welterweight-bg">
+                            <i class="fas fa-user-secret"></i>
+                        </div>
+                        <div class="champion-badge">
+                            <i class="fas fa-crown"></i> Campeón
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Belal Muhammad</h3>
+                        <p class="weight-class welterweight">Wélter</p>
+                        <p class="record">Récord: 23-3-0 (1 NC)</p>
+                        <p class="nickname">"Remember The Name"</p>
+                        <p class="bio">Campeón actual con un estilo de presión constante y excelente cardio. Especialista en control y volumen de golpes.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 4</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 3</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 0</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 10</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">Wrestling</span>
+                            <span class="style-tag">Boxing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fighter-card" data-category="welterweight" data-name="leon edwards">
+                    <div class="fighter-image">
+                        <div class="placeholder-img welterweight-bg">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Leon Edwards</h3>
+                        <p class="weight-class welterweight">Wélter</p>
+                        <p class="record">Récord: 22-3-0 (1 NC)</p>
+                        <p class="nickname">"Rocky"</p>
+                        <p class="bio">Ex-campeón británico conocido por su técnica refinada y capacidad de adaptación durante las peleas.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 7</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 3</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 1</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 0</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">Muay Thai</span>
+                            <span class="style-tag">BJJ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PESO LIGERO -->
+                <div class="fighter-card" data-category="lightweight" data-name="islam makhachev">
+                    <div class="fighter-image">
+                        <div class="placeholder-img lightweight-bg">
+                            <i class="fas fa-user-cog"></i>
+                        </div>
+                        <div class="champion-badge">
+                            <i class="fas fa-crown"></i> Campeón
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Islam Makhachev</h3>
+                        <p class="weight-class lightweight">Peso Ligero</p>
+                        <p class="record">Récord: 25-1-0</p>
+                        <p class="nickname">"The Eagle's Protégé"</p>
+                        <p class="bio">Campeón actual y protegido de Khabib. Especialista en grappling con sambo y wrestling de élite.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 4</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 11</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 3</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 13</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">Sambo</span>
+                            <span class="style-tag">Wrestling</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fighter-card" data-category="lightweight" data-name="charles oliveira">
+                    <div class="fighter-image">
+                        <div class="placeholder-img lightweight-bg">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Charles Oliveira</h3>
+                        <p class="weight-class lightweight">Peso Ligero</p>
+                        <p class="record">Récord: 34-10-0 (1 NC)</p>
+                        <p class="nickname">"Do Bronx"</p>
+                        <p class="bio">Ex-campeón brasileño con récords de más finalizaciones y sumisiones en la historia de UFC.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 10</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 16</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 1</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 1</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">BJJ</span>
+                            <span class="style-tag">Muay Thai</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PESO PLUMA -->
+                <div class="fighter-card" data-category="featherweight" data-name="ilia topuria">
+                    <div class="fighter-image">
+                        <div class="placeholder-img featherweight-bg">
+                            <i class="fas fa-user-tag"></i>
+                        </div>
+                        <div class="champion-badge">
+                            <i class="fas fa-crown"></i> Campeón
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Ilia Topuria</h3>
+                        <p class="weight-class featherweight">Peso Pluma</p>
+                        <p class="record">Récord: 15-0-0</p>
+                        <p class="nickname">"El Matador"</p>
+                        <p class="bio">Campeón invicto georgiano-español con poder de nocaut y excelente grappling. Primera persona en noquear a Alexander Volkanovski.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 7</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 6</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 1</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 15</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">Boxing</span>
+                            <span class="style-tag">Wrestling</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fighter-card" data-category="featherweight" data-name="alexander volkanovski">
+                    <div class="fighter-image">
+                        <div class="placeholder-img featherweight-bg">
+                            <i class="fas fa-user-crown"></i>
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Alexander Volkanovski</h3>
+                        <p class="weight-class featherweight">Peso Pluma</p>
+                        <p class="record">Récord: 26-4-0</p>
+                        <p class="nickname">"The Great"</p>
+                        <p class="bio">Ex-campeón australiano con el mayor número de defensas consecutivas en peso pluma. Excelente cardio y presión constante.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 12</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 1</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 5</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 0</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">Boxing</span>
+                            <span class="style-tag">Wrestling</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PESO GALLO -->
+                <div class="fighter-card" data-category="bantamweight" data-name="merab dvalishvili">
+                    <div class="fighter-image">
+                        <div class="placeholder-img bantamweight-bg">
+                            <i class="fas fa-user-clock"></i>
+                        </div>
+                        <div class="champion-badge">
+                            <i class="fas fa-crown"></i> Campeón
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Merab Dvalishvili</h3>
+                        <p class="weight-class bantamweight">Peso Gallo</p>
+                        <p class="record">Récord: 17-4-0</p>
+                        <p class="nickname">"The Machine"</p>
+                        <p class="bio">Campeón georgiano conocido por su cardio infinito y presión constante. Especialista en wrestling con volumen de takedowns.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 2</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 4</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 0</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 10</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">Wrestling</span>
+                            <span class="style-tag">Cardio</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fighter-card" data-category="bantamweight" data-name="sean omalley">
+                    <div class="fighter-image">
+                        <div class="placeholder-img bantamweight-bg">
+                            <i class="fas fa-user-edit"></i>
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Sean O'Malley</h3>
+                        <p class="weight-class bantamweight">Peso Gallo</p>
+                        <p class="record">Récord: 18-1-0 (1 NC)</p>
+                        <p class="nickname">"Sugar"</p>
+                        <p class="bio">Ex-campeón estadounidense con estilo único y poder de nocaut. Conocido por su precisión y timing excepcional.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 12</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 1</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 1</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 0</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">Boxing</span>
+                            <span class="style-tag">Karate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PESO MOSCA -->
+                <div class="fighter-card" data-category="flyweight" data-name="alexandre pantoja">
+                    <div class="fighter-image">
+                        <div class="placeholder-img flyweight-bg">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="champion-badge">
+                            <i class="fas fa-crown"></i> Campeón
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Alexandre Pantoja</h3>
+                        <p class="weight-class flyweight">Peso Mosca</p>
+                        <p class="record">Récord: 27-5-0</p>
+                        <p class="nickname">"The Cannibal"</p>
+                        <p class="bio">Campeón brasileño con excelente grappling y striking. Conocido por su agresividad y capacidad de finalización.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 11</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 11</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 2</span>
+                                <span class="stat"><i class="fas fa-fire"></i> Racha: 5</span>
+                            </div>
+                        </div>
+                        <div class="fighting-style">
+                            <span class="style-tag">BJJ</span>
+                            <span class="style-tag">Muay Thai</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fighter-card" data-category="flyweight" data-name="brandon moreno">
+                    <div class="fighter-image">
+                        <div class="placeholder-img flyweight-bg">
+                            <i class="fas fa-user-friends"></i>
+                        </div>
+                    </div>
+                    <div class="fighter-info">
+                        <h3>Brandon Moreno</h3>
+                        <p class="weight-class flyweight">Peso Mosca</p>
+                        <p class="record">Récord: 21-6-2</p>
+                        <p class="nickname">"The Assassin Baby"</p>
+                        <p class="bio">Ex-campeón mexicano, primer campeón mexicano en la historia de UFC. Excelente en el suelo con gran corazón de peleador.</p>
+                        <div class="fighter-stats">
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-fist-raised"></i> KO/TKO: 5</span>
+                                <span class="stat"><i class="fas fa-hand-scissors"></i> Sumisiones: 8</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat"><i class="fas fa-trophy"></i> Defensas: 2</span>
+                                <span class="stat"><i
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 20253e c UFC Guide. Proyecto educativo sobre artes marciales mixtas.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

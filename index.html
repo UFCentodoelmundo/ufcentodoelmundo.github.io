@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UFC Guide - Guía para Principiantes</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación fija -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>UFC <span>GUIDE</span></h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="pages/fighters.html" class="nav-link">Peleadores</a>
+                <a href="pages/styles.html" class="nav-link">Estilos</a>
+                <a href="pages/tips.html" class="nav-link">Tips</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenido al Mundo del <span>UFC</span></h1>
+            <p class="hero-subtitle">Tu guía completa para entender las artes marciales mixtas</p>
+            <button class="cta-button" onclick="scrollToGuide()">
+                <i class="fas fa-play"></i> Comenzar Guía
+            </button>
+        </div>
+    </section>
+
+    <!-- Sección de introducción -->
+    <section class="intro-section" id="guide-start">
+        <div class="container">
+            <h2>¿Qué es UFC?</h2>
+            <p>Ultimate Fighting Championship (UFC) es la organización de artes marciales mixtas más grande del mundo. Aquí aprenderás todo lo que necesitas saber para disfrutar de este emocionante deporte.</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-fist-raised"></i>
+                    <h3>Peleadores</h3>
+                    <p>Conoce a los mejores luchadores del octágono</p>
+                    <a href="pages/fighters.html" class="feature-link">Explorar</a>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Estilos de Pelea</h3>
+                    <p>Aprende sobre diferentes disciplinas de MMA</p>
+                    <a href="pages/styles.html" class="feature-link">Aprender</a>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Tips y Consejos</h3>
+                    <p>Consejos para entender mejor las peleas</p>
+                    <a href="pages/tips.html" class="feature-link">Descubrir</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 UFC Guide. Proyecto educativo sobre artes marciales mixtas.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

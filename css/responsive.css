@@ -1,0 +1,250 @@
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+    /* Navegación móvil */
+    .hamburger {
+        display: flex;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background: var(--dark-color);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+        padding: 2rem 0;
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .nav-menu a {
+        padding: 1rem;
+        display: block;
+        border-bottom: 1px solid var(--accent-color);
+    }
+    
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+    
+    /* Hero section */
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    /* Grids */
+    .features-grid,
+    .fighters-grid,
+    .styles-grid,
+    .tips-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .glossary-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+    
+    /* Cards */
+    .fighter-card,
+    .style-card,
+    .tip-card {
+        margin: 0 10px;
+    }
+    
+    /* Filtros */
+    .filters {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .filter-btn {
+        width: 200px;
+    }
+    
+    /* Quiz */
+    .quiz-options {
+        max-width: 100%;
+    }
+    
+    /* Contenedor */
+    .container {
+        padding: 0 15px;
+    }
+    
+    /* Espaciado */
+    .intro-section,
+    .main-content {
+        padding: 50px 0;
+    }
+    
+    .page-title {
+        font-size: 2rem;
+    }
+}
+
+/* Móviles */
+@media screen and (max-width: 480px) {
+    /* Hero */
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.9rem;
+    }
+    
+    .cta-button {
+        padding: 12px 25px;
+        font-size: 1rem;
+    }
+    
+    /* Navegación */
+    .nav-logo h2 {
+        font-size: 1.3rem;
+    }
+    
+    /* Cards */
+    .feature-card,
+    .fighter-card,
+    .style-card,
+    .tip-card {
+        padding: 1.5rem;
+        margin: 0 5px;
+    }
+    
+    /* Grids */
+    .fighters-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .glossary-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Quiz */
+    .quiz-section {
+        padding: 1.5rem;
+        margin: 0 5px 2rem;
+    }
+    
+    .quiz-question h3 {
+        font-size: 1.1rem;
+    }
+    
+    /* Títulos */
+    .page-title {
+        font-size: 1.8rem;
+        margin-bottom: 2rem;
+    }
+    
+    .intro-section h2 {
+        font-size: 2rem;
+    }
+    
+    /* Contenedor */
+    .container {
+        padding: 0 10px;
+    }
+    
+    /* Fighter stats */
+    .fighter-stats {
+        gap: 0.3rem;
+    }
+    
+    .stat {
+        padding: 0.3rem;
+        font-size: 0.7rem;
+    }
+    
+    /* Style features */
+    .style-features li {
+        padding: 0.3rem 0;
+        font-size: 0.9rem;
+    }
+}
+
+/* Pantallas muy pequeñas */
+@media screen and (max-width: 320px) {
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .page-title {
+        font-size: 1.5rem;
+    }
+    
+    .feature-card,
+    .fighter-card,
+    .style-card,
+    .tip-card {
+        padding: 1rem;
+    }
+    
+    .cta-button {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Pantallas grandes */
+@media screen and (min-width: 1400px) {
+    .container {
+        max-width: 1400px;
+    }
+    
+    .hero-title {
+        font-size: 4rem;
+    }
+    
+    .features-grid,
+    .fighters-grid,
+    .styles-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Modo landscape en móviles */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    .hero {
+        height: 100vh;
+        padding: 2rem 0;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+    
+    .navbar {
+        padding: 0.5rem 0;
+    }
+}

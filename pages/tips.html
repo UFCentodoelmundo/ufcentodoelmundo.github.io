@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tips y Consejos - UFC Guide</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>UFC <span>GUIDE</span></h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="fighters.html" class="nav-link">Peleadores</a>
+                <a href="styles.html" class="nav-link">Estilos</a>
+                <a href="tips.html" class="nav-link active">Tips</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+        <div class="container">
+            <h1 class="page-title">Tips para Entender UFC</h1>
+            
+            <!-- Quiz interactivo -->
+            <div class="quiz-section">
+                <h2>Quiz: ¿Cuánto sabes de UFC?</h2>
+                <div id="quiz-container">
+                    <div class="quiz-question" id="question-container">
+                        <h3 id="question-text">¿Cuántos rounds tiene una pelea de campeonato?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-answer="wrong">3 rounds</button>
+                            <button class="quiz-option" data-answer="correct">5 rounds</button>
+                            <button class="quiz-option" data-answer="wrong">7 rounds</button>
+                        </div>
+                    </div>
+                    <div class="quiz-result" id="quiz-result" style="display: none;">
+                        <p id="result-text"></p>
+                        <button id="next-question" class="cta-button">Siguiente Pregunta</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tips principales -->
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-number">1</div>
+                    <h3>Entiende las Posiciones</h3>
+                    <p>Aprende a identificar las posiciones básicas: guard, mount, side control, back control. Cada posición tiene ventajas y desventajas específicas.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-number">2</div>
+                    <h3>Conoce las Reglas</h3>
+                    <p>Familiarízate con las reglas unificadas de MMA: golpes prohibidos, criterios de puntuación, y formas de ganar una pelea.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-number">3</div>
+                    <h3>Observa la Estrategia</h3>
+                    <p>Fíjate en cómo los peleadores implementan su plan de juego: distancia, timing, y adaptación durante la pelea.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-number">4</div>
+                    <h3>Aprende Terminología</h3>
+                    <p>Conoce términos como: takedown, sprawl, submission, ground and pound, clinch work, y striking.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-number">5</div>
+                    <h3>Estudia los Estilos</h3>
+                    <p>Identifica los diferentes estilos de pelea y cómo interactúan entre sí: striker vs grappler, wrestler vs jiu-jitsu.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-number">6</div>
+                    <h3>Sigue las Estadísticas</h3>
+                    <p>Las estadísticas te ayudan a entender el rendimiento: strikes landed, takedown accuracy, submission attempts.</p>
+                </div>
+            </div>
+
+            <!-- Glosario básico -->
+            <div class="glossary-section">
+                <h2>Glosario Básico</h2>
+                <div class="glossary-grid">
+                    <div class="glossary-item">
+                        <h4>KO (Knockout)</h4>
+                        <p>Victoria por nocaut, cuando un peleador queda inconsciente.</p>
+                    </div>
+                    <div class="glossary-item">
+                        <h4>TKO (Technical Knockout)</h4>
+                        <p>Victoria técnica cuando el árbitro detiene la pelea.</p>
+                    </div>
+                    <div class="glossary-item">
+                        <h4>Submission</h4>
+                        <p>Victoria por sumisión, cuando un peleador se rinde.</p>
+                    </div>
+                    <div class="glossary-item">
+                        <h4>Decision</h4>
+                        <p>Victoria por decisión de los jueces al final de la pelea.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 UFC Guide. Proyecto educativo sobre artes marciales mixtas.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/quiz.js"></script>
+</body>
+</html>
